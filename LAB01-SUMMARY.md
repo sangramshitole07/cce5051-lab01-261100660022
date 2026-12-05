@@ -20,13 +20,7 @@ How to fill this in
 **Conflicted `team.md` (with diff3 markers):**
 
 ```
-<<<<<<< HEAD
-Lead: Ravi
-||||||| 5d406b8
-Lead: TBD
-=======
 Lead: Asha
->>>>>>> feature/lead
 ```
 
 **What base / ours / theirs represented here:** Base represents the common starting version of the file before the branches diverged, where the lead was `TBD`. Ours represents the version on my current `main` branch, where I changed the lead to `Ravi`. Theirs represents the incoming `feature/lead` branch, where the lead was changed to `Asha`.
