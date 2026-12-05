@@ -19,13 +19,19 @@ How to fill this in
 
 **Conflicted `team.md` (with diff3 markers):**
 
-```text
-TODO
+```
+<<<<<<< HEAD
+Lead: Ravi
+||||||| 5d406b8
+Lead: TBD
+=======
+Lead: Asha
+>>>>>>> feature/lead
 ```
 
-**What base / ours / theirs represented here:** TODO
+**What base / ours / theirs represented here:** Base represents the common starting version of the file before the branches diverged, where the lead was `TBD`. Ours represents the version on my current `main` branch, where I changed the lead to `Ravi`. Theirs represents the incoming `feature/lead` branch, where the lead was changed to `Asha`.
 
-**What `git merge --abort` restored and why it was safe:** TODO
+**What `git merge --abort` restored and why it was safe:** The `git merge --abort` command cancelled the unfinished merge and restored the tracked working tree and index to their pre-merge state. It was safe because I wanted to cancel the conflict-resolution attempt and return to the state before starting the merge. After aborting, the `main` branch still pointed to the `Set lead to Ravi` commit, and the feature branch had not been merged.
 
 ## Exercise 2 · Multi-file conflicts
 
