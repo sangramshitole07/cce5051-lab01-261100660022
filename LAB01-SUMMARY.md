@@ -33,20 +33,57 @@ Lead: Asha
 
 ```text
 TODO
+
+# Ours (main - pricing team)
+def total_value(items, discount_pct=0):
+    """Return the total value of (price, qty) items after a percentage discount."""
+    subtotal = sum(line_total(p, q) for p, q in items)
+    return round(subtotal * (100 - discount_pct) / 100, 2)
+
+
+# Theirs (feature/tax - tax team)
+def total_value(items, tax_pct=0):
+    """Return the total value of (price, qty) items including sales tax."""
+    subtotal = sum(line_total(p, q) for p, q in items)
+    return round(subtotal * (100 + tax_pct) / 100, 2)
 ```
 
 **My final `total_value`:**
 
 ```python
-TODO
+
+def total_value(items, discount_pct=0, tax_pct=0):
+    """Return the total value after discount and including sales tax."""
+
+    subtotal = sum(line_total(p, q) for p, q in items)
+
+    discounted_total = subtotal * (100 - discount_pct) / 100
+
+    final_total = discounted_total * (100 + tax_pct) / 100
+
+    return round(final_total, 2)
+
 ```
 
-**Why side-picking would have been wrong for `config.ini`:** TODO
+**Why side-picking would have been wrong for `config.ini`:**
+
+ TODO
+The pricing team's change on main preserved currency = INR, while the tax team's change added low_stock_threshold = 3. Choosing either side completely would have discarded the other team's change. I combined both settings in the final file so that both teams' requirements were preserved.
+
 
 **`git lg` after the merge and `./scripts/check.sh ex02`:**
 
 ```text
 TODO
+
+ [PASS] main tip is a merge of feature/tax
+  [PASS] no conflict markers on main
+  [PASS] no merge in progress and working tree clean
+  [PASS] test_inventory.py passes
+  [PASS] both test_discount and test_tax kept
+  [PASS] discount AND tax both applied (100, -10%, +18% = 106.2)
+  [PASS] config.ini: currency = INR (main) and threshold = 3 (tax team)
+  [PASS] README keeps both the Discounts and Tax section
 ```
 
 ## Exercise 3 · Rebase with repeated conflicts
