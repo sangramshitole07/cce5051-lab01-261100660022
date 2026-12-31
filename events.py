@@ -1,8 +1,9 @@
+
 """Print this week's campus events."""
 
 EVENTS = [
     ("Mon", "Cloud club meetup"),
-    ("Thu", "Placement talk"),
+    ("Thu", "Placement talk, 10 am, Room 101"),
     ("Fri", "Hackathon kick-off"),
     ("Sat", "Open source sprint"),
 ]
