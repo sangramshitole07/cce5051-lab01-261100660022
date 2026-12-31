@@ -33,19 +33,24 @@ c394083 fix(events): correct the hackathon title
 
 | Message | Result |
 |---|---|
-| `added new event` | TODO |
-| `Feat: add an event` | TODO |
-| `feat(events): add a long list of every single event that the cloud club is planning for this term` | TODO |
-| `fix(events): sort events by day` | TODO |
+| `added new event` | Refused – does not follow Conventional Commits format |
+| `Feat: add an event` | efused – commit type must be lowercase. |
+| `feat(events): add a long list of every single event that the cloud club is planning for this term` | single event that the cloud club is planning for this term
+
+Refused – first line has 97 characters, exceeding the 72-character limit. |
+| `fix(events): sort events by day` | 
+
+Accepted – follows the required format and is within 72 characters. |
 
 **`git ls-files -s .githooks`:**
 
 ```text
-TODO
+100755 1bd66ae228ac77c112a4e138bb0148065907dd3b 0 .githooks/commit-msg
+100755 52b8328685658966d1d8ab9d82f68bd1b5d1072b 0 .githooks/pre-commit
 ```
 
 **In your own words: why does a teammate who clones your repository not get your hooks automatically, and what one command do they need to run?**
-TODO
+Git hooks are normally stored in the .git/hooks directory, which is not included in Git commits. Therefore, when a teammate clones the repository, Git does not automatically install or activate the shared hooks. The hooks are stored in the committed .githooks directory, so the teammate must run git config core.hooksPath .githooks to tell Git to use them.
 
 ## Step 3 · A teammate pushes first
 
