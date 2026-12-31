@@ -93,14 +93,20 @@ When I ran `git pull`, Git downloaded my teammate's changes and tried to merge t
 
 ## Step 4 · A pull request
 
-**Link to your merged pull request:** TODO
+**Link to your merged pull request:** https://github.com/sangramshitole07/cce5051-lab01-261100660022/pull/1
 
-**Who reviewed it, and what did they ask for?** TODO
-
+**Who reviewed it, and what did they ask for?** 
+I reviewed my own pull request because I was working alone. I added a review comment asking to add a docstring explaining what the count function returns. I then added the docstring """Return the number of events.""" to the count function, pushed the new commit, and resolved the review conversation.
 **`git log --oneline --graph -5` on main after `git pull`:**
 
 ```text
-TODO
+*   a468fa5 (HEAD -> main, origin/main, origin/HEAD) Merge pull request #1 from sangramshitole07/feature/count
+|\
+| * 0c9dc0a docs(events): explain what count returns
+| * f3591cd feat(events): show how many events there are
+|/
+* f7e2c6e docs(summary): add step 3
+*   cb1dc27 Merge branch 'main' of https://github.com/sangramshitole07/cce5051-lab01-261100660022
 ```
 
 ## Step 5 · A release, and which workflow you used
