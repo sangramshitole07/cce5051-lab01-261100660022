@@ -140,7 +140,7 @@ I would choose GitFlow because the desktop application has planned releases ever
 **Output of `./scripts/check.sh all`:**
 
 ```text
-TODO
+
 ```
 
 ---
@@ -152,13 +152,13 @@ TODO
 **Stretch A · main is protected. The error a direct `git push` to main printed:**
 
 ```text
-TODO
+
 ```
 
 **Stretch B · the commit `git revert` made, and why revert suits a branch others already pulled:**
-TODO
+
 
 ## Use of AI tools
 
 <!-- Say which tool you used and for what, or write "None". -->
-TODO
+ChatGPT was used to understand the lab instructions, explain Git commands, troubleshoot Git configuration and merge conflicts, and help complete the LAB01-SUMMARY.md documentation. I executed the commands, performed the practical exercises, and verified the results myself.
