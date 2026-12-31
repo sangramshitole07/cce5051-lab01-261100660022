@@ -199,7 +199,14 @@ I would choose GitFlow because the desktop application has planned releases ever
 ```
 
 **Stretch B · the commit `git revert` made, and why revert suits a branch others already pulled:**
-
+- Found the original commit: `922ef88` (`feat(events): add the open source sprint`).
+- Created branch: `fix/cancel-sprint`.
+- Reverted the commit using `git revert`.
+- Revert commit: `a114d05`.
+- Added the reason: `The sprint was cancelled.`
+- Verified that the Saturday event was removed and the count became 3 events.
+- Pushed the branch and merged PR #2 into `main`.
+- Deleted the remote and local feature branch.
 
 ## Use of AI tools
 
