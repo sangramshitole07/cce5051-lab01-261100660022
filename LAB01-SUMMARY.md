@@ -57,23 +57,39 @@ Git hooks are normally stored in the .git/hooks directory, which is not included
 **The error `git push` printed when it was rejected:**
 
 ```text
-TODO
+My push was rejected because my teammate had already pushed a new commit to GitHub that was not present in my local repository. Git rejected my push to prevent overwriting my teammate's work. After running git pull, Git found that both of us had modified the same line in events.py, so it could not automatically decide which change to keep. I manually resolved the conflict by combining both changes.
 ```
 
 **The conflict as Git left it in `events.py` (with the marker lines):**
 
 ```text
-TODO
+<<<<<<< HEAD
+    ("Thu", "Placement talk"),
+||||||| 4c819c9
+    ("Wed", "Placement talk"),
+=======
+    ("Wed", "Placement talk","10 am","Room 101"),
+>>>>>>> 7222e453464f8f37b54dd6548dbbc010ae2b6d1c
 ```
 
 **`git log --oneline --graph -5` after you pushed the merge:**
 
 ```text
-TODO
+git log --oneline --graph -5
+./scripts/check.sh step3
+*   cb1dc27 (HEAD -> main, origin/main, origin/HEAD) Merge branch 'main' of https://github.com/sangramshitole07/cce5051-lab01-261100660022
+|\  
+| * 7222e45 feat(events): add time and room for the placement talk
+* | 6498407 fix(events): move the placement talk to thursday
+|/  
+* 4c819c9 docs(summary): add step 2
+* dbea451 build: share git hooks with the team
 ```
 
 **In your own words: why was your push rejected, and why did `git pull` stop with a conflict instead of merging on its own?**
-TODO
+My push was rejected because my teammate had already pushed a new commit to GitHub that was not present in my local repository. Git rejected my push to prevent overwriting my teammate's changes.
+
+When I ran `git pull`, Git downloaded my teammate's changes and tried to merge them with my local changes. Both of us modified the same line in `events.py`, but with different information. Git could not automatically decide which change to keep, so it stopped and reported a merge conflict. I resolved it manually by keeping Thursday from my change and 10 am and Room 101 from my teammate's change.
 
 ## Step 4 · A pull request
 
