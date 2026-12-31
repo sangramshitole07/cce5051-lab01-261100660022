@@ -114,14 +114,26 @@ I reviewed my own pull request because I was working alone. I added a review com
 **`git show v1.0.0 --stat` (first 12 lines are enough):**
 
 ```text
-TODO
+tag v1.0.0
+Tagger: sangram <skshitole10@gmail.com>
+Date:   Thu Dec 31 15:38:31 2026 +0000
+
+Release 1.0.0
+
+commit c0602b9d9efa306b23c0c59fe9bb7030e4637715 (HEAD -> main, tag: v1.0.0, origin/main, origin/HEAD)
+Author: sangram <skshitole10@gmail.com>
+Date:   Thu Dec 31 13:31:24 2026 +0000
+
+    docs(summary): add step 4
+
+ LAB01-SUMMARY.md | 14 ++++++++++----
 ```
 
 **Which workflow did this repository follow today: trunk-based development, GitHub flow or GitFlow? Give two facts from your history that show it.**
-TODO
+We followed GitHub flow. First, we created a short-lived feature branch named feature/count instead of developing the feature directly on main. Second, we created Pull Request #1, reviewed the code, added a documentation fix in a second commit, and merged the pull request into main.
 
 **A team ships a desktop app once every three months, and shops keep using old versions for a year. Which workflow would you choose for them, and why?**
-TODO
+I would choose GitFlow because the desktop application has planned releases every three months and multiple older versions need to be supported. Separate release branches make it easier to maintain older versions and provide bug fixes without affecting the latest development work.
 
 ## Step 6 · Self-check
 
