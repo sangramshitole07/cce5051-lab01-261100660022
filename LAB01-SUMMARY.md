@@ -181,7 +181,7 @@ I would choose GitFlow because the desktop application has planned releases ever
   [PASS] nothing left uncommitted
   [PASS] main on GitHub is the same as your main (everything pushed)
 == LAB01-SUMMARY.md
-  [PASS] no TODO left
+  [PASS]
 
 33 passed, 0 failed
 ```
